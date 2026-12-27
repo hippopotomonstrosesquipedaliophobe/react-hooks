@@ -6,9 +6,10 @@
  * @copyright 2026 ©️ Mr.MudBean
  * @since 2026-07-09 15:55
  * @version 1.0.0
- * @lastModified 2026-12-20 14:42
+ * @lastModified 2026-12-27 17:18
  */
 
+/// <reference types="node" />
 import { defineConfig } from '@rspack/cli';
 import HtmlRspackPlugin from 'html-rspack-plugin';
 import { rspack } from '@rspack/core';
