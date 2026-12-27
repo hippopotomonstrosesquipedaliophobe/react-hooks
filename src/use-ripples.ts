@@ -2,11 +2,11 @@
  * @module @vvi/react-hooks/index
  * @file use-ripples.ts
  * @description   ripple 的主要核心逻辑
- * @author MrMudBean <Mr.MudBean@outlook.com>
+ * @author MrMudBean <MudBean@outlook.com>
  * @copyright 2026 ©️ MrMudBean
  * @since 2025-06-20 01:37
  * @version 2.0.0-alpha.0
- * @lastModified 2026-07-07 09:14
+ * @lastModified 2026-12-27 13:34
  */
 'use client';
 
@@ -18,9 +18,9 @@ import { dog } from './utils/dog';
 
 /**
  * ## 使用绘制 ripples 上一层
+ * 上游 [`@vvi/ripple`](https://www.npmjs.com/package/@vvi/ripple) 更新，当前版本构建的 `ripple` 默认是分帧初始化的，如果需要同步（初始化最高将可能达 50ms ，在高刷屏幕上出现卡帧），可使用 `ripple.current.init()` 同步执行
  * @param canvas `usrRef` 包裹的 `HTMLCanvasElement`，用于绘制图像
  * @param option  初始化的
- * @see  [useRipples](https://lmssee.com/custom-hooks/use-ripples)
  * @see  [JQuery ripple](https://github.com/sirxemic/jquery.ripples)
  * @example
  * 下面是在 <BackgroundRipple> 中使用

@@ -9,6 +9,8 @@ import { dog } from './utils/dog';
 
 /**
  * ## 懒加载使用涟漪 hook
+ *
+ * 上游 [`@vvi/ripple`](https://www.npmjs.com/package/@vvi/ripple) 更新，当前版本构建的 `ripple` 默认是分帧初始化的，如果需要同步（初始化最高将可能达 50ms ，在高刷屏幕上出现卡帧），可使用 `ripple.current.init()` 同步执行
  * @param canvas
  * @param option
  */

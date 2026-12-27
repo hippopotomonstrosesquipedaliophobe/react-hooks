@@ -2,11 +2,11 @@
  * @module @vvi/react-hooks/useInputIsComposing
  * @file useInputIsComposing.ts
  * @description 使用输入框是否完成输入状态
- * @author MrMudBean <Mr.MudBean@outlook.com>
+ * @author MrMudBean <MudBean@outlook.com>
  * @copyright 2026 ©️ MrMudBean
  * @since 2025-01-07 11:23
  * @version 2.0.0-alpha.0
- * @lastModified 2026-07-06 17:16
+ * @lastModified 2026-12-27 13:26
  */
 
 'use client';
@@ -21,7 +21,6 @@ import type { RefObject } from 'react';
  * @description 用于判断当前的输入状态是否结束
  * @param inputRef [RefObject<HTMLInputElement | HTMLTextAreaElement>] 输入框的 ref
  * @returns  RefObject<boolean>
- * @see   [useInputIscComposing](https://npm.lmssee.com/react-hooks/use-input-is-composing)
  * @example
  * ```ts
  *  import { useInputIsComposing } from '@vvi/react-hooks';

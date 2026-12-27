@@ -10,7 +10,8 @@
     "eg/**/*.ts",
     "scripts/",
     "eg/",
-    ".d.ts"
+    ".d.ts",
+    "rspack.config.ts"
   ],
   "exclude": ["node_modules", "dist"]
 }

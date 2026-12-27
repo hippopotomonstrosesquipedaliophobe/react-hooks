@@ -2,11 +2,11 @@
  * @module @vvi/react-hooks/useAnimationFrame
  * @file useAnimationFrame.ts
  * @description 使用 animationFrame
- * @author MrMudBean <Mr.MudBean@outlook.com>
+ * @author MrMudBean <MudBean@outlook.com>
  * @copyright 2026 ©️ MrMudBean
  * @since 2025-01-07 11:23
  * @version 2.0.0-alpha.0
- * @lastModified 2026-07-06 17:16
+ * @lastModified 2026-12-27 13:27
  */
 
 'use client';
@@ -60,7 +60,6 @@ export type AnimationFrameOption =
  * @param callback  使用回调函数。回调函数有两个参数，除了默认的时间，还有另一个用于暂停后的记时时间。如果没有主动暂停，两者时间总是趋近于相等的（可能有其他延迟造成时间差越来越大）。如果没有暂停需求，使用第一个默认时间就可以了。
  * @param [option=false] 使用第二参数，可指定是否立即执行及是否仅执行一次
  * @returns  返回值包含执行状态
- * @see   [useAnimationFrame](https://npm.lmssee.com/react-hooks/use-animation-frame)
  * @example
  * ```ts
  *  import { useAnimationFrame } from '@vvi/react-hooks';
